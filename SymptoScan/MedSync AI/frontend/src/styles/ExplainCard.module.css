@@ -1,0 +1,38 @@
+/* ExplainCard — Dark HUD styling */
+.main {
+    width: 100%;
+    padding: 18px 22px;
+    background: rgba(9, 13, 22, 0.5);
+    border: 1px solid var(--glass-border);
+    border-left: 4px solid var(--primary);
+    margin: 18px 0;
+    border-radius: 12px;
+    min-height: 48px;
+    position: relative;
+    box-sizing: border-box;
+    box-shadow: var(--glass-glow), inset 0 0 10px rgba(225, 29, 72, 0.05);
+    transition: all 0.3s ease;
+}
+
+.main:hover {
+    border-color: var(--glass-border-hover);
+    box-shadow: var(--glass-glow), var(--hud-glow);
+    background: rgba(15, 22, 38, 0.6);
+}
+
+.main h3 {
+    margin: 0 0 8px 0;
+    font-family: "Outfit", "Inter", sans-serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 0.2px;
+}
+
+.main p {
+    margin: 0;
+    color: var(--text-main);
+    font-size: 0.92rem;
+    line-height: 1.6;
+    font-weight: 500;
+}

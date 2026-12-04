@@ -1,0 +1,17 @@
+{
+  "name": "medsync-ai",
+  "version": "1.0.0",
+  "description": "MedSync AI — AI-driven medical terminology platform bridging complex medical language with patient-friendly explanations",
+  "private": true,
+  "scripts": {
+    "start:frontend": "cd frontend && npm start",
+    "start:backend": "cd backend && npm run dev",
+    "start": "cd frontend && npm start",
+    "install:frontend": "cd frontend && npm install",
+    "install:backend": "cd backend && npm install",
+    "install:all": "npm run install:frontend && npm run install:backend",
+    "build": "cd frontend && npm run build"
+  },
+  "keywords": ["medical", "ai", "health", "nlp", "3d-anatomy"],
+  "license": "MIT"
+}

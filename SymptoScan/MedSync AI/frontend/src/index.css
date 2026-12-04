@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg: #05070c;
+  --bg-darker: #020306;
+  --bg-lighter: #090d16;
+  --primary: #e11d48;
+  --primary-light: #fb7185;
+  --primary-dark: #be123c;
+  --secondary: rgba(225, 29, 72, 0.06);
+  --secondary-light: rgba(225, 29, 72, 0.12);
+  --grey: rgba(255, 255, 255, 0.08);
+  --accent-cyan: #06b6d4;
+  --accent-violet: #8b5cf6;
+  --text-main: #f3f4f6;
+  --text-muted: #9ca3af;
+  
+  /* Card / Glass system (Dark HUD) */
+  --glass-bg: rgba(9, 13, 22, 0.65);
+  --glass-bg-hover: rgba(15, 22, 38, 0.8);
+  --glass-border: rgba(225, 29, 72, 0.15);
+  --glass-border-hover: rgba(225, 29, 72, 0.35);
+  --glass-border-glow: rgba(225, 29, 72, 0.5);
+  --glass-glow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  --hud-glow: 0 0 15px rgba(225, 29, 72, 0.15);
+  --hud-glow-intense: 0 0 25px rgba(225, 29, 72, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  overflow-x: hidden;
+  font-family: "Outfit", "Inter", sans-serif;
+  color: var(--text-main);
+  background-color: var(--bg);
+  scroll-behavior: smooth;
+}
+
+body {
+  background: radial-gradient(circle at 50% 0%, #0c1224 0%, var(--bg) 75%);
+  color: var(--text-main);
+  padding: 0;
+  margin: 0;
+  min-height: 100vh;
+}
+

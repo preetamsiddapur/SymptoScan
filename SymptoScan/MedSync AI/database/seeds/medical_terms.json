@@ -1,0 +1,52 @@
+[
+  {
+    "term": "hypertension",
+    "definition": "High blood pressure — when the force of blood against artery walls is consistently too high.",
+    "category": "cardiovascular"
+  },
+  {
+    "term": "tachycardia",
+    "definition": "A heart rate that's too fast, generally above 100 beats per minute at rest.",
+    "category": "cardiovascular"
+  },
+  {
+    "term": "dyspnea",
+    "definition": "Difficulty breathing or shortness of breath.",
+    "category": "respiratory"
+  },
+  {
+    "term": "edema",
+    "definition": "Swelling caused by excess fluid trapped in body tissues.",
+    "category": "general"
+  },
+  {
+    "term": "anemia",
+    "definition": "A condition where you lack enough healthy red blood cells to carry oxygen.",
+    "category": "hematology"
+  },
+  {
+    "term": "arrhythmia",
+    "definition": "An irregular heartbeat — the heart may beat too quickly, too slowly, or irregularly.",
+    "category": "cardiovascular"
+  },
+  {
+    "term": "diabetes mellitus",
+    "definition": "A group of diseases that affect how the body uses blood sugar (glucose).",
+    "category": "endocrine"
+  },
+  {
+    "term": "inflammation",
+    "definition": "The body's response to injury or infection — causes redness, swelling, heat, and pain.",
+    "category": "general"
+  },
+  {
+    "term": "malignant",
+    "definition": "Describes a condition that is severe and progressively worsening, often refers to cancer.",
+    "category": "oncology"
+  },
+  {
+    "term": "benign",
+    "definition": "Not harmful; a benign tumor does not spread to other parts of the body.",
+    "category": "oncology"
+  }
+]

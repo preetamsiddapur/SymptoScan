@@ -1,0 +1,170 @@
+/* DiagramCard — Dark HUD styling */
+.main {
+    width: 100%;
+    margin: 24px 0;
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px);
+    border-radius: 16px;
+    box-shadow: var(--glass-glow), var(--hud-glow);
+    border: 1.5px solid var(--glass-border);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.main:hover {
+    border-color: var(--glass-border-hover);
+    box-shadow: var(--glass-glow), var(--hud-glow-intense);
+}
+
+.header {
+    background: linear-gradient(135deg, rgba(225, 29, 72, 0.15) 0%, rgba(15, 22, 38, 0.45) 100%);
+    border-bottom: 1.5px solid var(--glass-border);
+    padding: 18px 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.header h3 {
+    margin: 0;
+    color: #ffffff;
+    font-family: "Outfit", sans-serif;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.badge {
+    background: rgba(225, 29, 72, 0.12);
+    color: var(--primary-light);
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 9999px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: 1px solid var(--glass-border-hover);
+}
+
+.viewerWrapper {
+    width: 100%;
+    height: 480px;
+    background: rgba(2, 3, 6, 0.4);
+    position: relative;
+    border-bottom: 1.5px solid var(--glass-border);
+}
+
+.viewer {
+    border: none;
+    height: 100%;
+    width: 100%;
+    display: block;
+}
+
+.explanationSection {
+    padding: 24px;
+    background: transparent;
+}
+
+.explanationSection h4 {
+    margin: 0 0 14px 0;
+    color: var(--primary-light);
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.explanationSection h4::before {
+    content: "";
+    display: inline-block;
+    width: 4px;
+    height: 16px;
+    background: var(--primary);
+    border-radius: 2px;
+    box-shadow: 0 0 8px var(--primary);
+}
+
+.explanationContent {
+    background: rgba(15, 22, 38, 0.35);
+    border: 1.5px solid var(--glass-border);
+    border-radius: 10px;
+    padding: 18px;
+    box-shadow: inset 0 0 12px rgba(0, 0, 0, 0.25);
+}
+
+.explanationText {
+    margin: 0;
+    color: var(--text-main);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    font-family: "Outfit", "Inter", sans-serif;
+    font-weight: 500;
+    white-space: pre-wrap;
+}
+
+.loadingContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px;
+    background: rgba(15, 22, 38, 0.25);
+    border-radius: 10px;
+    border: 1.5px solid var(--glass-border);
+}
+
+.loadingText {
+    margin: 0;
+    color: var(--primary-light);
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 600;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.pulseBar {
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary) 25%, var(--primary-light) 50%, var(--primary) 75%);
+    background-size: 200% 100%;
+    animation: loadingBar 1.6s infinite linear;
+    border-radius: 2px;
+}
+
+@keyframes loadingBar {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+.errorContainer {
+    background: rgba(239, 68, 68, 0.08);
+    border: 1.5px solid rgba(239, 68, 68, 0.25);
+    border-radius: 10px;
+    padding: 16px 20px;
+}
+
+.errorText {
+    margin: 0;
+    color: #f87171;
+    font-size: 0.9rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.errorText::before {
+    content: "⚠️";
+}

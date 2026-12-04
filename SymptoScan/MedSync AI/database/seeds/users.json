@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Dr. Jing Kai",
+    "email": "jingkai@medsync-ai.app",
+    "role": "doctor",
+    "preferences": {
+      "language": "en",
+      "simplificationLevel": "advanced"
+    }
+  },
+  {
+    "name": "Patient Demo",
+    "email": "patient@medsync-ai.app",
+    "role": "patient",
+    "preferences": {
+      "language": "en",
+      "simplificationLevel": "basic"
+    }
+  }
+]
